@@ -41,6 +41,7 @@ This section details the available endpoints of the AWSAttacks API, including th
   - Example Request and Response
 
 - **Endpoint: Malicious Files**
+  - This API is currently under dev
   - Path: `/v1/maliciousfile`
   - Parameters: `date`
   - Response Format
@@ -73,7 +74,8 @@ Example response:
 
 ### API Authentication
 
-For obtaining API free keys please reach out to [email](me@himanshuanand.com)
+To obtain a free API key, please contact us at [me@himanshuanand.com](mailto:me@himanshuanand.com). API keys are necessary for accessing the AWSAttacks API and ensure secure usage.
+
 
 ---
 
@@ -82,7 +84,7 @@ For obtaining API free keys please reach out to [email](me@himanshuanand.com)
 
 ### Contributing to AWSAttacks
 
-Nothing for now.
+We welcome contributions to the AWSAttacks project. For guidelines on how to contribute, please refer to our [contribution guidelines](https://github.com/unknownhad/AWSAttacks/blob/main/CONTRIBUTING.md).
 
 ---
 
@@ -90,6 +92,6 @@ Nothing for now.
 
 ### Contact and Support
 
-Contact [email](me@himanshuanand.com) for support and queries related to the AWSAttacks project or open a [issue](https://github.com/unknownhad/AWSAttacks/issues)
+For support and queries related to the AWSAttacks project, please reach out to [me@himanshuanand.com](mailto:me@himanshuanand.com) or open an [issue](https://github.com/unknownhad/AWSAttacks/issues) on GitHub.
 
 ---
