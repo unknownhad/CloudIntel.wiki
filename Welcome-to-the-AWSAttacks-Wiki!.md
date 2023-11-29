@@ -53,6 +53,8 @@ curl -X GET \
   -H 'x-email: [Your_Email]'
 ```
 ###Response:
+Example response: 
+```
 [
     {
         "IP": "95.38.252.168",
@@ -64,6 +66,7 @@ curl -X GET \
     }
 ...
 ]
+```
 ---
 
 ## Authentication
