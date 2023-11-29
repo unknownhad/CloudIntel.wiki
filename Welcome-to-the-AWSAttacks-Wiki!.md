@@ -49,7 +49,7 @@ This section details the available endpoints of the AWSAttacks API, including th
 ##Request
 ```
 curl -X GET \
-  'https://cloudintel.himanshuanand.com/v1/maliciousip?date=2023-11-28' \
+  'https://cloudintel.himanshuanand.com/v1/maliciousip?date=MM-DD-YYYY' \
   -H 'x-api-key: [Your_API_Key]' \
   -H 'x-email: [Your_Email]'
 ```
