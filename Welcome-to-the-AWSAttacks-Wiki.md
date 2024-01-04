@@ -46,6 +46,7 @@ This section details the available endpoints of the AWSAttacks API, including th
   - Parameters: `date`
   - Response Format
   - Example Request and Response
+
 ##Request
 ```
 curl -X GET \
@@ -74,7 +75,7 @@ Example response:
 
 ### API Authentication
 
-To obtain a free API key, please contact us at [me@himanshuanand.com](mailto:me@himanshuanand.com). API keys are necessary for accessing the AWSAttacks API and ensure secure usage.
+To obtain a free API key, please contact us at [me@himanshuanand.com](mailto:me@himanshuanand.com) OR fill this [form here](https://forms.gle/Eo163CxUssNE1S7z7). API keys are necessary for accessing the AWSAttacks API and ensure secure usage.
 
 
 ---
